@@ -1,43 +1,43 @@
 Naming schemes:
 
 1. MAIN_URL/{type}/{lookup}/
-2. MAIN_URL/{type}/by-{lookup field}/{lookup}/
+1. MAIN_URL/{type}/by-{lookup field}/{lookup}/
 
 - faq:
-    - faq categories (naming scheme a):
+    - faq categories (naming scheme 1):
         - type: faqcategories
         - lookup: numeric ID of faq category
-    - faq questions (naming schme a):
+    - faq questions (naming schme 1):
         - type: faq
         - lookup: numeric ID of faq question
-    - faq questions by audience (naming scheme b):
+    - faq questions by audience (naming scheme 2):
         - type: faq
         - lookup field: audience
         - lookup: numeric id of audience
-    - faq questions by county (naming scheme b):
+    - faq questions by county (naming scheme 2):
         - type: faq
         - lookup field: county
         - lookup: numeric id of county (amtlicher gemeindeschlüssel)   
 -poi:
-    - poi categories (naming scheme a):
+    - poi categories (naming scheme 1):
         - type: poicategories
         - lookup: numeric ID of poi category
-    - pois (naming schme a):
+    - pois (naming schme 1):
         - type: poi
         - lookup: numeric ID of poi
-    - pois by audience (naming scheme b):
+    - pois by audience (naming scheme 2):
         - type: poi
         - lookup field: audience
         - lookup: numeric id of audience
-    - pois by county (naming scheme b):
+    - pois by county (naming scheme 2):
         - type: poi
         - lookup field: county
         - lookup: numeric id of county (amtlicher gemeindeschlüssel)
 - phrasebook:
-        phrasebook categories (naming scheme a):
+        phrasebook categories (naming scheme 1):
         - type: phrasecategories
         - lookup: numeric ID of phrasebook category
-    - phrases (naming schme a):
+    - phrases (naming schme 1):
         - type: phrasebook
         - lookup: text ID of phrase
                 
