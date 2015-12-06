@@ -1,0 +1,1 @@
+There is a OpenStreetMap/Mapnik tile provider. The TileUrl is 'http://{s}.osm.germany-says-wel come.de/osm/{z}/{x}/{y}.png'
