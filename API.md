@@ -22,6 +22,9 @@ Naming schemes:
         - type: faq
         - lookup field: category
         - lookup: numeric id of category
+    - faq create new entry:
+        - type: MAIN_URL/faq/
+        - post request containing: "translations" array with entry for each language which contains an array with the key "questions", a "county" and a "name" of the questioning person (optional)
 -poi:
     - poi categories (naming scheme 1):
         - type: poicategories
@@ -44,5 +47,5 @@ Naming schemes:
     - phrases (naming schme 1):
         - type: phrasebook
         - lookup: text ID of phrase
-                
+
 MAIN_URL of test server is https://gsw.pajowu.de
