@@ -18,6 +18,10 @@ Naming schemes:
         - type: faq
         - lookup field: county
         - lookup: numeric id of county (amtlicher gemeindeschlüssel)   
+    - faq questions by category (naming scheme 2):
+        - type: faq
+        - lookup field: category
+        - lookup: numeric id of category
 -poi:
     - poi categories (naming scheme 1):
         - type: poicategories
